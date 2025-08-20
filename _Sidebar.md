@@ -1,0 +1,4 @@
+- [Project Proposal](https://github.com/EML-Labs/PPG-Peak-Detection-on-FPGA/wiki/Project-Proposal)
+- Setup
+   - [Development Environment](https://github.com/EML-Labs/PPG-Peak-Detection-on-FPGA/wiki/Setup-Development-Environment)
+   - [Module](https://github.com/EML-Labs/PPG-Peak-Detection-on-FPGA/wiki/Setup-a-Module)
